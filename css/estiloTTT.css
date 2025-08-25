@@ -1,0 +1,98 @@
+body{
+    background-image: url(https://64.media.tumblr.com/84f238b07191dd110f50819ff346f99c/tumblr_p7rzoloLcU1x5ra9co3_540.gif);
+    background-size: cover;
+    background-position: top;
+    text-align: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: 0;
+}
+h2{
+    color: rgb(255, 255, 255);
+}
+p{
+    color: #777777;
+}
+/* Zona del TTT */
+.TicTacToe{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 5px;
+    width: 500px;
+    height: 500px;
+    margin: auto;
+    cursor: pointer;
+}
+.cuadricula{
+    background-color: transparent;
+    border: 4px,rgb(255, 255, 255,);
+    border-style: inset;
+    border-radius: 5px;
+    display: grid;
+    place-items: center;
+}
+.cuadricula img{
+    max-width: 70%;
+    max-height: 70%;
+    object-fit: contain;
+}
+/* Navegacion */
+.navegacionMenu{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5px;
+    margin: auto;
+    place-items: center;
+}
+/* Animacion del boton Start/Volver al menu */
+.animacion{
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+}
+.animacion::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #ffffff;
+    transition: .1s;
+}
+.animacion:hover::after{
+    width: 100%;
+    transition: width 1s ;
+
+}
+.animacion:hover{
+    transform: translate(-4px, -4px);
+}
+/* Media query */
+@media (max-width: 768px) {
+    .TicTacToe {
+        grid-template-columns: repeat(3, 90px);
+        grid-template-rows: repeat(3, 90px);
+        gap: 6px;
+    }
+
+    .cuadricula {
+        width: 90px;
+        height: 90px;
+        font-size: 1.2rem;
+    }
+
+    #titulo2 {
+        width: 250px;
+    }
+
+    #p1 {
+        font-size: 1rem;
+    }
+
+    button {
+        font-size: 0.9rem;
+        padding: 8px 12px;
+    }
+}

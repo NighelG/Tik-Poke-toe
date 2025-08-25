@@ -1,0 +1,35 @@
+https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/c14ca8d4-cde1-49c3-9bec-5ba43c65f174/de2qwap-dcb697e6-d017-43a1-a600-c1f1658de414.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcL2MxNGNhOGQ0LWNkZTEtNDljMy05YmVjLTViYTQzYzY1ZjE3NFwvZGUycXdhcC1kY2I2OTdlNi1kMDE3LTQzYTEtYTYwMC1jMWYxNjU4ZGU0MTQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.IUbW0fJHad-cl504U4tepFrMVv6SSZTKqzyWwJGoL-w
+
+/* comentado por que TAL VEZ me sirva despues let tablilla=['','','','','','','','','']; */
+
+//Vestigio de un error anterior
+/* const cuadroActivado=()=>{
+    for (let cuadroTic of Activado){
+        cuadroTic.disabled=false;
+        cuadroTic.innerText=""
+    }
+}
+//ni me acuerdo para que era esto seguro ya lo puse y todavia lo tengo aqui, ahi me doy cuenta depurando
+const cuadroDesactivado=()=>{
+    for (let cuadroTic of desactivado){
+        cuadroTic.disabled=true;
+    }
+}
+ */
+
+https://wallpapercave.com/wp/wp2711114.gif
+
+https://images.steamusercontent.com/ugc/1862800643587205256/4C9556F0E634AF7F82C97E197674ECA5D87AE634/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true
+
+https://64.media.tumblr.com/c71d4525323cd235ddbec11777fe74e0/tumblr_mqlpsaautV1scncwdo1_500.gif
+
+c:\Users\ESTUDI~1\AppData\Local\Temp\ee59c7031ba0fbbd4477428958357aad.gif
+
+Rayquaza
+https://64.media.tumblr.com/6794739b290720d1b8d76d4a25fccb0f/tumblr_p7rzoloLcU1x5ra9co1_540.gif
+
+Groudon
+https://64.media.tumblr.com/59fa8fae7a445654d4ab56c19bbe82e2/tumblr_p7rzoloLcU1x5ra9co2_540.gif
+
+Kyogre
+https://64.media.tumblr.com/84f238b07191dd110f50819ff346f99c/tumblr_p7rzoloLcU1x5ra9co3_540.gif

@@ -1,0 +1,57 @@
+body{
+    text-align: center;
+    color: rgb(82, 92, 68);
+    background-image: url(https://64.media.tumblr.com/6794739b290720d1b8d76d4a25fccb0f/tumblr_p7rzoloLcU1x5ra9co1_540.gif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    margin: 0;
+}
+p{
+    color: #c0c0c0;
+}
+#titleUnown{
+    border-radius: 10px;
+    border-bottom: solid;
+    border-width: 5px;
+    border-color: rgb(0, 0, 0);
+}
+/* Amimacion del boton Start/Volver al menu */
+.animacion{
+    display: inline-block;
+    color: #000000;
+    text-decoration: none;
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+}
+.animacion::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #000000;
+    transition: .1s;
+}
+.animacion:hover::after{
+    width: 100%;
+    transition: width 1s ;
+}
+.animacion:hover{
+    transform: translate(-4px, -4px);
+}
+/* Media query */
+@media (max-width:768px){
+    #titleUnown{
+        width: 300px;
+    }
+    #titleABC{
+        font-size: 1.5rem; 
+    }
+    a.animacion img{
+        width: 200px;
+    }
+    p{
+        font-size: 1rem;
+    }
+}
